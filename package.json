@@ -1,0 +1,16 @@
+{
+  "name": "gassho-villages-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "日本三大合掌村 3D 導覽",
+  "scripts": { "build": "node tools/build.mjs", "start": "node tools/serve.mjs" },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.19.3",
+    "gsap": "3.13.0",
+    "maplibre-gl": "5.9.0",
+    "three": "0.180.0",
+    "tone": "15.1.22"
+  },
+  "devDependencies": { "esbuild": "0.25.10" }
+}

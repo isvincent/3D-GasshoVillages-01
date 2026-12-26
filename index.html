@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>日本三大合掌村 3D 導覽｜荻町・相倉・菅沼</title>
+<meta name="description" content="走進白川鄉荻町、五箇山相倉與菅沼的 3D 村落。依真實地形與建物輪廓建模，含語音導覽、四季日夜、合掌屋剖面與雪滑實驗。">
+<meta name="theme-color" content="#1c2f42">
+<meta property="og:title" content="日本三大合掌村 3D 導覽"><meta property="og:description" content="荻町、相倉、菅沼：真實地形上的合掌村，語音帶你走一趟。"><meta property="og:type" content="website"><meta property="og:image" content="icons/og.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="合掌三村">
+<link rel="preload" href="fonts/hakoya.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mode="intro">
+<canvas id="view" aria-label="合掌村 3D 場景，可拖曳旋轉、滾輪縮放" tabindex="0"></canvas>
+<div id="hover" role="status" hidden></div>
+<header id="top">
+  <button id="brand" title="回到庄川流域"><svg viewBox="0 0 32 28" aria-hidden="true"><path d="M16 1 31 24h-5V27H6v-3H1z" fill="currentColor"/><path d="M12.5 13h7v4h-7zM10 19.5h12v4H10z" fill="var(--lamp)"/></svg><span>合掌三村</span></button>
+  <nav id="worlds" aria-label="選擇場景"></nav>
+  <div id="tools"></div>
+</header>
+<section id="intro">
+  <h1>日本三大合掌村</h1>
+  <p>荻町、相倉、菅沼，沿著同一條庄川。地形、道路與每棟屋子的位置，都取自真實測量資料。</p>
+  <div class="row"><button class="btn main" id="goTour">開始語音導覽</button><button class="btn" id="goFree">自己逛</button></div>
+  <p class="hint" id="introHint"></p>
+</section>
+<aside id="panel" aria-live="off" hidden>
+  <button id="grip" aria-label="展開或收合說明"><i></i></button>
+  <div id="pbody"></div>
+</aside>
+<section id="talk" hidden></section>
+<div id="caption" hidden></div>
+<footer id="dock">
+  <div id="env"></div>
+  <div id="skyline" role="list" aria-label="導覽站點"></div>
+  <div id="play"></div>
+</footer>
+<button id="leave" class="btn main" hidden>離開座位</button>
+<div id="toast" role="status"></div>
+<dialog id="dlg"><div id="dlgIn"></div></dialog>
+<div id="load"><div><svg viewBox="0 0 120 96" aria-hidden="true"><path class="r" d="M60 6 114 84"/><path class="r" d="M60 6 6 84"/><path class="f" d="M34 47h52M24 62h72M14 77h92"/></svg><p id="loadT">正在搭起屋架</p></div></div>
+<noscript>這個網站需要啟用 JavaScript 與 WebGL。</noscript>
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
